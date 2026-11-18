@@ -1,0 +1,7 @@
+/* Estilos globais mínimos. Cores, espaçamentos e tipografia ficam por conta
+   das classes do Bootstrap aplicadas diretamente nos componentes. */
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

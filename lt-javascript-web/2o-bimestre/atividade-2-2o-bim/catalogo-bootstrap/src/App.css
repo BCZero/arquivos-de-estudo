@@ -1,0 +1,16 @@
+/* Somente o que as classes do Bootstrap não resolvem sozinhas. */
+
+/* PERSONALIZAÇÃO: classe própria "card-atividade" com efeito de hover.
+   O Bootstrap não tem uma classe que mova o card ao passar o ponteiro,
+   então o efeito é escrito aqui. */
+.card-atividade {
+  /* deixa a subida e a troca de borda suaves (0,25 s) */
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.card-atividade:hover {
+  /* o card sobe 8px e cresce 2% */
+  transform: translateY(-8px) scale(1.02);
+  /* a borda muda para o âmbar usado no cabeçalho */
+  border-color: var(--bs-warning) !important;
+}
