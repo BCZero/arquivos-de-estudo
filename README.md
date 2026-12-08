@@ -1,4 +1,4 @@
-# Bruno Cesar Sampaio Ribeiro de Assis
+# Bruno Sampaio
 
 ### Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedor em formação
 
