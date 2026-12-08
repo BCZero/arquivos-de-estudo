@@ -14,18 +14,18 @@ Os arquivos **não são materiais didáticos do curso** — são implementaçõe
 
 ## 🛠️ Tecnologias e ferramentas utilizadas
 
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Git](https://img.shields.io/badge/Git-versionamento-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-repositório-181717?style=for-the-badge&logo=github&logoColor=white)
+![Python](.github/badges/python.svg)
+![NumPy](.github/badges/numpy.svg)
+![Pandas](.github/badges/pandas.svg)
+![Matplotlib](.github/badges/matplotlib.svg)
+![JavaScript](.github/badges/javascript.svg)
+![HTML5](.github/badges/html5.svg)
+![CSS3](.github/badges/css3.svg)
+![React](.github/badges/react.svg)
+![Vite](.github/badges/vite.svg)
+![Bootstrap](.github/badges/bootstrap.svg)
+![Git](.github/badges/git.svg)
+![GitHub](.github/badges/github.svg)
 
 ---
 
@@ -85,7 +85,6 @@ Os projetos avaliativos finais do 2º semestre estão organizados na pasta `trab
 |---|---|
 | `treino-ferias-2026-1/` | 29 scripts Python de lógica e fundamentos (estruturas condicionais, laços `for`/`while`, funções com `return`, listas, acumuladores e contadores) + o guia `dominando_git.md`. |
 | `treino-ferias-2026-2/` | Estudos de férias em JavaScript (`java-script/m01/`). |
-| `guia-de-estudos/` | Trilhas de estudo de ADS, DevOps e IA (`trilha-devsecops-ads-2026-2027.md`, `trilha-integrada-ads-devops-ia-2026-2027.md`, `Projetos-coreelec-devops-ads-27.md`, `orientacao-fluxo-git.md`). |
 | `comandos-git.md` | Anotações de comandos essenciais do Git na raiz do repositório. |
 
 ---
