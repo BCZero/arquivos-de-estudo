@@ -7,3 +7,10 @@ const mensagem = `${quantidade} unidades de ${produto} custam R$ ${precoFinal.to
 
 console.log(mensagem);
 alert(mensagem);
+
+const limpo = " maria silva ".trim().toUpperCase();
+console.log(limpo, limpo.length);
+
+let total = 0; 
+total = total + 5;
+console.log("O total é ",  total);
