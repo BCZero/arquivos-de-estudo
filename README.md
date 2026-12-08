@@ -1,80 +1,105 @@
-﻿# 📚 Arquivos de Estudo — Prática em Python
+# 📚 Arquivos de Estudo — ADS (SENAC/DF)
 
-> **Repositório de prática pessoal** desenvolvido durante o curso de **Análise e Desenvolvimento de Sistemas** no SENAC/DF.
+> **Repositório de prática pessoal e trabalhos acadêmicos** desenvolvido durante o curso de **Análise e Desenvolvimento de Sistemas** no SENAC/DF.
 
 ---
 
 ## 👨‍💻 Sobre este repositório
 
-Este repositório reúne os **códigos que desenvolvi para praticar** os conceitos estudados em aula. Cada arquivo representa um exercício ou experimento pessoal com o objetivo de consolidar o aprendizado de lógica de programação, estruturas de controle, funções e boas práticas com Python.
+Este repositório reúne os **exercícios, projetos práticos e trabalhos avaliativos** desenvolvidos ao longo da minha graduação em Análise e Desenvolvimento de Sistemas. O objetivo é consolidar o aprendizado em lógica de programação, análise e visualização de dados com Python, desenvolvimento web com JavaScript, manipulação do DOM, React e estilização responsiva com Bootstrap.
 
-Os arquivos **não são materiais didáticos do curso** — são implementações próprias, escritas por mim enquanto estudo e reforço os conteúdos vistos em sala.
+Os arquivos **não são materiais didáticos do curso** — são implementações próprias, escritas por mim durante as aulas, revisões, trabalhos finais e treinos de férias.
 
 ---
 
-## 🛠️ Tecnologias utilizadas
+## 🛠️ Tecnologias e ferramentas utilizadas
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-7-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-versionamento-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-repositório-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-## 📂 Estrutura dos arquivos
+## 🏆 Trabalhos Finais — 2º Semestre
 
-### 🐍 Scripts Python — Lógica e Fundamentos
+Os projetos avaliativos finais do 2º semestre estão organizados na pasta `trabalhos-finais/`:
 
-| Arquivo | Descrição |
-|---|---|
-| `acumulador_boolean.py` | Acumulador com laço `while` e condição de parada com número negativo |
-| `acumulador_contador.py` | Uso de acumuladores e contadores com estruturas de repetição |
-| `aplicar_desconto.py` | Cálculo de desconto aplicado a um valor com entrada do usuário |
-| `calcular_media_func.py` | Cálculo de média com uso de função definida (`def`) |
-| `calcular_media_func_interativ.py` | Versão interativa do cálculo de média com entrada dinâmica |
-| `contagem_decolagem.py` | Contagem regressiva com `for`, simulando contagem de decolagem |
-| `conversor_brl_usd_return.py` | Conversor de Real para Dólar usando função com `return` |
-| `eh_par.py` | Verificação se um número é par ou ímpar |
-| `func_encontrar_maior.py` | Função para encontrar o maior número em uma sequência |
-| `func_encontrarmaior_append.py` | Versão com lista dinâmica e `append` para encontrar o maior elemento |
-| `func_filtrar_pares.py` | Função que filtra apenas os números pares de uma lista |
-| `func_par.py` | Função modular para verificação de paridade |
-| `func_par_didatico.py` | Versão comentada e didática da função de verificação de paridade |
-| `funcao-return1.py` | Introdução ao uso de `return` em funções |
-| `funcao_lista.py` | Manipulação de listas dentro de funções |
-| `lista-for-seletor.py` | Percorrendo listas com `for` e selecionando elementos |
-| `notas_media.py` | Coleta de notas e cálculo de média com avaliação de aprovação |
-| `palavras_longas_func.py` | Função que filtra palavras longas de uma lista |
-| `palavras_longas_interativo.py` | Versão interativa com entrada do usuário para filtragem de palavras |
-| `par_impar.py` | Verificação de paridade com estrutura condicional simples |
-| `saudacao_input_basic.py` | Programa básico de saudação com `input` |
-| `saudar_user_avacado.py` | Variação de saudação com lógica avançada |
-| `saudar_user_def.py` | Saudação encapsulada em função com `def` |
-| `somar_lista_func.py` | Função para somar todos os elementos de uma lista |
-| `tabuada_for.py` | Geração de tabuada com laço `for` |
-| `termometro.py` | Conversão ou classificação de temperatura com condicionais |
-| `testador_ano_bissexto.py` | Verifica se um ano é bissexto com lógica condicional |
-| `teste_de_senha.py` | Validação de senha com estrutura de repetição e condicionais |
+| Projeto | Disciplina | Tecnologias | Descrição | Caminho |
+|---|---|---|---|---|
+| **BS Cineflixx — Catálogo de Filmes e Séries** | Linguagem de Programação para Web I | React 19, Vite 7, Bootstrap 5.3 | Aplicação estática com 9 produções (6 filmes e 3 séries), componentes reutilizáveis (`Cabecalho`, `ListaProducoes`, `CardProducao`, `Rodape`), grid responsivo (`1 / 2 / 3` colunas), renderização condicional de destaques e badges com cores oficiais da classificação indicativa brasileira. | `trabalhos-finais/JSbruno-cesar-sampaio-ribeiro-de-assis/bruno-cesar-sampaio-ribeiro-de-assis/` |
+| **Análise de Vendas — BS Tech Store** | Linguagem Técnica de Programação (Python) | Python, Pandas, NumPy, Matplotlib, openpyxl | Leitura e validação da planilha `brunoCesarSampaioRibeiroDeAssis.xlsx`, cálculo de `faturamento`, cinco análises obrigatórias com `groupby()`, filtros dinâmicos (acima da média e por região), menu interativo, modo automático (`--auto`), exportação de gráficos em PNG e script gerador da base (`gerar_planilha.py`). | `trabalhos-finais/LTP1-atividade_tema1_bruno/atividade_bruno/` |
 
 ---
 
-### 📝 Anotações e Guias
+## 🎓 Trabalhos e Atividades do 2º Semestre (`segundo-semestre-ads/`)
 
-| Arquivo | Descrição |
-|---|---|
-| `dominando_git.md` | Guia pessoal de Git: do `git init` ao fluxo de trabalho com dois computadores. Inclui comandos essenciais, fluxo de push/pull e tabela comparativa entre `fetch` e `pull`. |
+### 🐍 Linguagem Técnica de Programação — Python (`linguagem-tecnica-python/`)
+
+| Bimestre | Pasta / Arquivo | O que foi desenvolvido |
+|---|---|---|
+| **1º Bimestre** | `1o-bimestre/atividade_avaliativa_01.py` | Sistema de aprovação de empréstimo com validação de idade, margem de 30% e limite de 50% do salário. |
+| **1º Bimestre** | `1o-bimestre/calcular-status-alunos-notas.py` · `maior-nota-reprovados.py` | Cálculo de médias, classificação de aprovação/reprovação e análise de notas. |
+| **1º Bimestre** | `1o-bimestre/aula6/atividade_avaliativa1.py` | Menu interativo sobre tupla de preços (`min`, `max` e `sum`). |
+| **1º Bimestre** | `1o-bimestre/aula7/atividade23-09-2026.py` | Cadastro dinâmico de alunos e cursos utilizando listas e dicionários em laço `while`. |
+| **1º Bimestre** | `1o-bimestre/aula5/` · `aula6/` · `bruno-sampaio/` · `revisao-prova-1o-bimestre/` | Listas de exercícios práticos e revisão para a avaliação do 1º bimestre. |
+| **2º Bimestre** | `2o-bimestre/bibliotecas/aula10/atividade-avaliativa/atividade_numpy_monitoramento.py` | **Atividade avaliativa de NumPy**: análise matricial de monitoramento de servidores (dimensões, média, mínimo, máximo, desvio padrão geral e por servidor). |
+| **2º Bimestre** | `2o-bimestre/bibliotecas/` (`aula09/`, `aula10/`, `aula11-revisao/`, `pandas1.py`) | Introdução a `NumPy`, `Pandas` (criação e leitura de `DataFrame`) e anotações técnicas (`numpy.md`, `ambiente.md`). |
+| **2º Bimestre** | `2o-bimestre/aula14/` (`ex2.py`, `ex3.py`, `vendas (2).xlsx`) | Análise de planilha de vendas com Pandas e geração de gráficos com Matplotlib. |
 
 ---
 
-## 🎯 Temas praticados
+### 🌐 Linguagem de Programação para Web — JavaScript & React (`lt-javascript-web/`)
 
-- ✅ Entrada e saída de dados (`input` / `print`)
-- ✅ Estruturas condicionais (`if`, `elif`, `else`)
-- ✅ Estruturas de repetição (`for`, `while`)
-- ✅ Funções com e sem `return`
-- ✅ Listas e manipulação de coleções
-- ✅ Acumuladores e contadores
-- ✅ Formatação de strings com f-strings
-- ✅ Versionamento com Git e GitHub
+| Bimestre | Pasta / Projeto | O que foi desenvolvido |
+|---|---|---|
+| **1º Bimestre** | `1o-bimestre/aula5/` · `lanchonete/` | Primeiros exercícios com lógica em JavaScript no navegador (`prompt`, `alert`, condicionais e laços). |
+| **1º Bimestre** | `1o-bimestre/lista-9ex/` | **Lista Prática Integradora (9 exercícios)**: cálculos comerciais, tarifas, atendimento prioritário e validações, acompanhados de `registro_testes.txt`. |
+| **1º Bimestre** | `1o-bimestre/revisao-prova-1bi/` | Exercícios de revisão para a prova do 1º bimestre. |
+| **2º Bimestre** | `2o-bimestre/atividade1-2o-bimestre/lista-dom-bruno_sampaio/` | **Lista de Manipulação do DOM (8 exercícios)**: páginas interativas em HTML, CSS e JavaScript puro com menu unificado (`index.html`), documentação (`LEIA-ME.txt`) e registro de testes (`testes.txt`). |
+| **2º Bimestre** | `2o-bimestre/aula10/` | Prática de funções e estruturas de dados em JavaScript. |
+| **2º Bimestre** | `2o-bimestre/aula11/` | Primeiro projeto com **React + Vite** (renderização dinâmica da *Jornada Acadêmica 2026/2* e verificação condicional de vagas). |
+| **2º Bimestre** | `2o-bimestre/atividade-2-2o-bim/catalogo-bootstrap/` | **Catálogo Responsivo com Bootstrap 5**: catálogo da Semana Acadêmica em React + Vite com componentes (`Cabecalho`, `CardAtividade`, `Rodape`), grid 1/2/3 colunas, badges de vagas disponíveis/esgotadas e efeito hover customizado. |
+
+---
+
+### ⚙️ Engenharia de Software (`eng-software/`)
+
+| Arquivo | Descrição |
+|---|---|
+| `eng-software/requirements.txt` | Registro de dependências utilizadas na disciplina (`requests`, `urllib3`). |
+
+---
+
+## 📂 Demais pastas do repositório
+
+| Pasta / Arquivo | Conteúdo |
+|---|---|
+| `treino-ferias-2026-1/` | 29 scripts Python de lógica e fundamentos (estruturas condicionais, laços `for`/`while`, funções com `return`, listas, acumuladores e contadores) + o guia `dominando_git.md`. |
+| `treino-ferias-2026-2/` | Estudos de férias em JavaScript (`java-script/m01/`). |
+| `guia-de-estudos/` | Trilhas de estudo de ADS, DevOps e IA (`trilha-devsecops-ads-2026-2027.md`, `trilha-integrada-ads-devops-ia-2026-2027.md`, `Projetos-coreelec-devops-ads-27.md`, `orientacao-fluxo-git.md`). |
+| `comandos-git.md` | Anotações de comandos essenciais do Git na raiz do repositório. |
+
+---
+
+## 🎯 Temas praticados até aqui
+
+- ✅ Entrada e saída de dados, condicionais (`if/elif/else`) e laços (`for/while`) em Python e JavaScript
+- ✅ Funções modulares, listas, tuplas, dicionários e objetos
+- ✅ Análise numérica e estatística com **NumPy**
+- ✅ Leitura, limpeza, filtros e agrupamentos (`groupby`) de planilhas `.xlsx` com **Pandas** e **openpyxl**
+- ✅ Visualização de dados e exportação de gráficos com **Matplotlib**
+- ✅ Manipulação do **DOM** e eventos com JavaScript puro, HTML5 e CSS3
+- ✅ Interfaces componentizadas e responsivas com **React**, **Vite** e **Bootstrap 5**
+- ✅ Versionamento de código com **Git** e **GitHub**
 
 ---
 
@@ -82,10 +107,10 @@ Os arquivos **não são materiais didáticos do curso** — são implementaçõe
 
 | | |
 |---|---|
-| **Autor** | Bruno Sampaio |
+| **Autor** | Bruno Cesar Sampaio Ribeiro de Assis |
 | **Curso** | Análise e Desenvolvimento de Sistemas |
 | **Instituição** | SENAC/DF |
-| **Período** | Janeiro de 2026 — em andamento |
+| **Período** | Janeiro de 2026 — Formatura prevista para Dezembro de 2027 |
 
 ---
 
