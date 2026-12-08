@@ -1,116 +1,85 @@
-# 📚 Arquivos de Estudo — ADS (SENAC/DF)
+# Bruno Cesar Sampaio Ribeiro de Assis
 
-> **Repositório de prática pessoal e trabalhos acadêmicos** desenvolvido durante o curso de **Análise e Desenvolvimento de Sistemas** no SENAC/DF.
+### Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedor em formação
 
----
+Comecei meus estudos em programação em **janeiro de 2026** e curso **Análise e Desenvolvimento de Sistemas no SENAC/DF**, com conclusão prevista para **dezembro de 2027**. Este repositório registra minha evolução: dos primeiros exercícios de lógica aos projetos de análise de dados e desenvolvimento web que construo hoje.
 
-## 👨‍💻 Sobre este repositório
-
-Este repositório reúne os **exercícios, projetos práticos e trabalhos avaliativos** desenvolvidos ao longo da minha graduação em Análise e Desenvolvimento de Sistemas. O objetivo é consolidar o aprendizado em lógica de programação, análise e visualização de dados com Python, desenvolvimento web com JavaScript, manipulação do DOM, React e estilização responsiva com Bootstrap.
-
-Os arquivos **não são materiais didáticos do curso** — são implementações próprias, escritas por mim durante as aulas, revisões, trabalhos finais e treinos de férias.
-
----
-
-## 🛠️ Tecnologias e ferramentas utilizadas
+Meu foco atual está em **Python para análise de dados** e **desenvolvimento web com JavaScript e React**. Gosto de aprender na prática, transformar conceitos em soluções funcionais e documentar o que desenvolvo.
 
 ![Python](.github/badges/python.svg)
-![NumPy](.github/badges/numpy.svg)
-![Pandas](.github/badges/pandas.svg)
-![Matplotlib](.github/badges/matplotlib.svg)
 ![JavaScript](.github/badges/javascript.svg)
 ![HTML5](.github/badges/html5.svg)
 ![CSS3](.github/badges/css3.svg)
 ![React](.github/badges/react.svg)
 ![Vite](.github/badges/vite.svg)
 ![Bootstrap](.github/badges/bootstrap.svg)
+![Pandas](.github/badges/pandas.svg)
+![NumPy](.github/badges/numpy.svg)
+![Matplotlib](.github/badges/matplotlib.svg)
 ![Git](.github/badges/git.svg)
 ![GitHub](.github/badges/github.svg)
 
 ---
 
-## 🏆 Trabalhos Finais — 2º Semestre
+## Minha evolução
 
-Os projetos avaliativos finais do 2º semestre estão organizados na pasta `trabalhos-finais/`:
+### Janeiro a julho de 2026 · Primeiros passos
 
-| Projeto | Disciplina | Tecnologias | Descrição | Caminho |
-|---|---|---|---|---|
-| **BS Cineflixx — Catálogo de Filmes e Séries** | Linguagem de Programação para Web I | React 19, Vite 7, Bootstrap 5.3 | Aplicação estática com 9 produções (6 filmes e 3 séries), componentes reutilizáveis (`Cabecalho`, `ListaProducoes`, `CardProducao`, `Rodape`), grid responsivo (`1 / 2 / 3` colunas), renderização condicional de destaques e badges com cores oficiais da classificação indicativa brasileira. | `trabalhos-finais/JSbruno-cesar-sampaio-ribeiro-de-assis/bruno-cesar-sampaio-ribeiro-de-assis/` |
-| **Análise de Vendas — BS Tech Store** | Linguagem Técnica de Programação (Python) | Python, Pandas, NumPy, Matplotlib, openpyxl | Leitura e validação da planilha `brunoCesarSampaioRibeiroDeAssis.xlsx`, cálculo de `faturamento`, cinco análises obrigatórias com `groupby()`, filtros dinâmicos (acima da média e por região), menu interativo, modo automático (`--auto`), exportação de gráficos em PNG e script gerador da base (`gerar_planilha.py`). | `trabalhos-finais/LTP1-atividade_tema1_bruno/atividade_bruno/` |
+Comecei pela lógica de programação e pelos fundamentos de Python: entrada e saída de dados, condições, repetições, funções, listas, acumuladores e contadores. Os exercícios e desafios dessa etapa estão reunidos em [`treino-ferias-2026-1/`](treino-ferias-2026-1/).
+
+### Segundo semestre de 2026 · Novas linguagens e aplicações
+
+Ampliei a prática para JavaScript, HTML e CSS. Passei de exercícios de lógica executados no navegador para páginas interativas com eventos e manipulação do DOM. Em Python, avancei para estruturas de dados e bibliotecas de análise, como NumPy, Pandas e Matplotlib.
+
+Também comecei a desenvolver interfaces com componentes reutilizáveis usando React e Vite, além de aplicar Bootstrap para criar layouts responsivos. A organização por disciplina e bimestre está em [`segundo-semestre-ads/`](segundo-semestre-ads/).
+
+### Etapa atual · Projetos integrando os conhecimentos
+
+No estágio atual, consigo reunir programação, organização de dados e apresentação de resultados em trabalhos mais completos. Os projetos abaixo mostram essa evolução em duas frentes: desenvolvimento web e análise de dados.
 
 ---
 
-## 🎓 Trabalhos e Atividades do 2º Semestre (`segundo-semestre-ads/`)
+## Projetos em destaque
 
-### 🐍 Linguagem Técnica de Programação — Python (`linguagem-tecnica-python/`)
+### [BS Cineflixx — Catálogo de filmes e séries](trabalhos-finais/JSbruno-cesar-sampaio-ribeiro-de-assis/bruno-cesar-sampaio-ribeiro-de-assis/)
 
-| Bimestre | Pasta / Arquivo | O que foi desenvolvido |
+Aplicação de catálogo construída com **React 19, Vite 7 e Bootstrap 5.3**. Apresenta filmes e séries em cards, usa componentes reutilizáveis, renderização condicional para destaques e um grid responsivo. O projeto pratica a composição de interfaces e a exibição de dados em uma aplicação web.
+
+### [Análise de vendas — BS Tech Store](trabalhos-finais/LTP1-atividade_tema1_bruno/)
+
+Projeto em **Python** que lê uma planilha Excel e analisa faturamento por produto, categoria, mês e região. Usa **Pandas** para filtros e agrupamentos, **NumPy** para cálculos e **Matplotlib** para gerar gráficos. Inclui menu interativo, execução automática e script para gerar a base de dados.
+
+---
+
+## Conhecimentos praticados
+
+- **Lógica e programação:** condições, laços, funções, listas, tuplas, dicionários e modularização em Python e JavaScript.
+- **Análise de dados:** leitura e validação de planilhas, cálculos, filtros, agrupamentos com `groupby()` e visualizações com Pandas, NumPy, openpyxl e Matplotlib.
+- **Desenvolvimento web:** páginas com HTML e CSS, interatividade com JavaScript, eventos e manipulação do DOM.
+- **Interfaces:** componentes React, props, renderização de listas e layouts responsivos com Bootstrap.
+- **Ferramentas:** Git e GitHub para versionamento e organização dos estudos.
+
+---
+
+## Organização do repositório
+
+| Diretório | Conteúdo |
+|---|---|
+| [`treino-ferias-2026-1/`](treino-ferias-2026-1/) | Prática de fundamentos e lógica com Python. |
+| [`segundo-semestre-ads/`](segundo-semestre-ads/) | Exercícios e projetos das disciplinas de Python, JavaScript para Web e Engenharia de Software. |
+| [`trabalhos-finais/`](trabalhos-finais/) | Projetos avaliativos de análise de dados e desenvolvimento web. |
+| [`treino-ferias-2026-2/`](treino-ferias-2026-2/) | Estudos práticos de JavaScript. |
+
+Este é um repositório de aprendizado em andamento: os exercícios mostram o processo, e os projetos em destaque apresentam aplicações mais completas do que venho estudando.
+
+---
+
+## Formação
+
+| Curso | Instituição | Período |
 |---|---|---|
-| **1º Bimestre** | `1o-bimestre/atividade_avaliativa_01.py` | Sistema de aprovação de empréstimo com validação de idade, margem de 30% e limite de 50% do salário. |
-| **1º Bimestre** | `1o-bimestre/calcular-status-alunos-notas.py` · `maior-nota-reprovados.py` | Cálculo de médias, classificação de aprovação/reprovação e análise de notas. |
-| **1º Bimestre** | `1o-bimestre/aula6/atividade_avaliativa1.py` | Menu interativo sobre tupla de preços (`min`, `max` e `sum`). |
-| **1º Bimestre** | `1o-bimestre/aula7/atividade23-09-2026.py` | Cadastro dinâmico de alunos e cursos utilizando listas e dicionários em laço `while`. |
-| **1º Bimestre** | `1o-bimestre/aula5/` · `aula6/` · `bruno-sampaio/` · `revisao-prova-1o-bimestre/` | Listas de exercícios práticos e revisão para a avaliação do 1º bimestre. |
-| **2º Bimestre** | `2o-bimestre/bibliotecas/aula10/atividade-avaliativa/atividade_numpy_monitoramento.py` | **Atividade avaliativa de NumPy**: análise matricial de monitoramento de servidores (dimensões, média, mínimo, máximo, desvio padrão geral e por servidor). |
-| **2º Bimestre** | `2o-bimestre/bibliotecas/` (`aula09/`, `aula10/`, `aula11-revisao/`, `pandas1.py`) | Introdução a `NumPy`, `Pandas` (criação e leitura de `DataFrame`) e anotações técnicas (`numpy.md`, `ambiente.md`). |
-| **2º Bimestre** | `2o-bimestre/aula14/` (`ex2.py`, `ex3.py`, `vendas (2).xlsx`) | Análise de planilha de vendas com Pandas e geração de gráficos com Matplotlib. |
+| Análise e Desenvolvimento de Sistemas | SENAC/DF | **Janeiro de 2026 — Dezembro de 2027 (conclusão prevista)** |
 
 ---
 
-### 🌐 Linguagem de Programação para Web — JavaScript & React (`lt-javascript-web/`)
-
-| Bimestre | Pasta / Projeto | O que foi desenvolvido |
-|---|---|---|
-| **1º Bimestre** | `1o-bimestre/aula5/` · `lanchonete/` | Primeiros exercícios com lógica em JavaScript no navegador (`prompt`, `alert`, condicionais e laços). |
-| **1º Bimestre** | `1o-bimestre/lista-9ex/` | **Lista Prática Integradora (9 exercícios)**: cálculos comerciais, tarifas, atendimento prioritário e validações, acompanhados de `registro_testes.txt`. |
-| **1º Bimestre** | `1o-bimestre/revisao-prova-1bi/` | Exercícios de revisão para a prova do 1º bimestre. |
-| **2º Bimestre** | `2o-bimestre/atividade1-2o-bimestre/lista-dom-bruno_sampaio/` | **Lista de Manipulação do DOM (8 exercícios)**: páginas interativas em HTML, CSS e JavaScript puro com menu unificado (`index.html`), documentação (`LEIA-ME.txt`) e registro de testes (`testes.txt`). |
-| **2º Bimestre** | `2o-bimestre/aula10/` | Prática de funções e estruturas de dados em JavaScript. |
-| **2º Bimestre** | `2o-bimestre/aula11/` | Primeiro projeto com **React + Vite** (renderização dinâmica da *Jornada Acadêmica 2026/2* e verificação condicional de vagas). |
-| **2º Bimestre** | `2o-bimestre/atividade-2-2o-bim/catalogo-bootstrap/` | **Catálogo Responsivo com Bootstrap 5**: catálogo da Semana Acadêmica em React + Vite com componentes (`Cabecalho`, `CardAtividade`, `Rodape`), grid 1/2/3 colunas, badges de vagas disponíveis/esgotadas e efeito hover customizado. |
-
----
-
-### ⚙️ Engenharia de Software (`eng-software/`)
-
-| Arquivo | Descrição |
-|---|---|
-| `eng-software/requirements.txt` | Registro de dependências utilizadas na disciplina (`requests`, `urllib3`). |
-
----
-
-## 📂 Demais pastas do repositório
-
-| Pasta / Arquivo | Conteúdo |
-|---|---|
-| `treino-ferias-2026-1/` | 29 scripts Python de lógica e fundamentos (estruturas condicionais, laços `for`/`while`, funções com `return`, listas, acumuladores e contadores) + o guia `dominando_git.md`. |
-| `treino-ferias-2026-2/` | Estudos de férias em JavaScript (`java-script/m01/`). |
-| `comandos-git.md` | Anotações de comandos essenciais do Git na raiz do repositório. |
-
----
-
-## 🎯 Temas praticados até aqui
-
-- ✅ Entrada e saída de dados, condicionais (`if/elif/else`) e laços (`for/while`) em Python e JavaScript
-- ✅ Funções modulares, listas, tuplas, dicionários e objetos
-- ✅ Análise numérica e estatística com **NumPy**
-- ✅ Leitura, limpeza, filtros e agrupamentos (`groupby`) de planilhas `.xlsx` com **Pandas** e **openpyxl**
-- ✅ Visualização de dados e exportação de gráficos com **Matplotlib**
-- ✅ Manipulação do **DOM** e eventos com JavaScript puro, HTML5 e CSS3
-- ✅ Interfaces componentizadas e responsivas com **React**, **Vite** e **Bootstrap 5**
-- ✅ Versionamento de código com **Git** e **GitHub**
-
----
-
-## 🏫 Identificação
-
-| | |
-|---|---|
-| **Autor** | Bruno Cesar Sampaio Ribeiro de Assis |
-| **Curso** | Análise e Desenvolvimento de Sistemas |
-| **Instituição** | SENAC/DF |
-| **Período** | Janeiro de 2026 — Formatura prevista para Dezembro de 2027 |
-
----
-
-> *"Aprender a programar é aprender a pensar de forma estruturada. Cada arquivo aqui é um passo nessa jornada."*
+*Em constante aprendizado, construindo conhecimento projeto por projeto.*
